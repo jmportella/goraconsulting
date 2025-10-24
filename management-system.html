@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GORA Consulting — Management System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="navbar">
+    <div class="logo-container">
+      <a href="index.html">
+        <img src="Gora_Consulting.png" alt="GORA Consulting logo" class="logo-img" />
+      </a>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a href="management-system.html">Management System ISO</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="management-hero">
+    <h1>Management System Solutions</h1>
+    <p>We help organizations implement, maintain, and continuously improve management systems tailored to operational excellence and ISO standards.</p>
+    <a href="index.html#contact" class="btn">Contact Us</a>
+  </section>
+
+  <!-- ISO Standards Section -->
+  <section class="management-section" id="standards">
+    <h2>ISO Standards We Support</h2>
+    <div class="cards-container">
+      <div class="service-card">
+        <h3>ISO 9001</h3>
+        <p>Quality Management Systems to ensure consistent product and service quality across all processes.</p>
+      </div>
+      <div class="service-card">
+        <h3>ISO 14001</h3>
+        <p>Environmental Management Systems to reduce impact, optimize resources, and comply with regulations.</p>
+      </div>
+      <div class="service-card">
+        <h3>ISO 45001</h3>
+        <p>Occupational Health & Safety Management for a safe, compliant, and proactive work environment.</p>
+      </div>
+      <div class="service-card">
+        <h3>ISO 37001</h3>
+        <p>Anti-Bribery Management Systems for corporate integrity and regulatory compliance.</p>
+      </div>
+      <div class="service-card">
+        <h3>Other ISO Standards</h3>
+        <p>Customized ISO solutions tailored to your company’s unique operational and strategic requirements.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Approach Section -->
+  <section class="management-section" id="approach">
+    <h2>Our Approach</h2>
+    <div class="cards-container">
+      <div class="service-card">
+        <h3>Gap Analysis</h3>
+        <p>Identify gaps between current operations and ISO requirements to design an effective plan.</p>
+      </div>
+      <div class="service-card">
+        <h3>Documentation</h3>
+        <p>Create procedures, policies, and manuals aligned with ISO standards and your business needs.</p>
+      </div>
+      <div class="service-card">
+        <h3>Training & Audits</h3>
+        <p>Empower your team through training and pre-certification audits to ensure compliance.</p>
+      </div>
+      <div class="service-card">
+        <h3>Certification Preparation</h3>
+        <p>Provide full support to pass certification audits successfully and maintain continual improvement.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 GORA Consulting. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Scroll animation
+    const fadeElements = document.querySelectorAll('.fade-in');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.2 });
+    fadeElements.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
